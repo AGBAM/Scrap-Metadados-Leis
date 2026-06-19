@@ -64,7 +64,7 @@ def principal(palavras_chave,path_save):
         pd.DataFrame({'leis':leis,'assuntos':assuntos,'status':status,'links':links}).to_json(f'{path_save}'+"\\"+f'{chave}.json')
 
     driver.quit()
-principal(['iptu','divida ativa'],r"C:\Users\antho\OneDrive\Desktop\pasta_teste")
+
     
 
 
